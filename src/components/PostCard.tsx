@@ -1,7 +1,7 @@
 import { convertDate } from "@/util/date";
 import Link from "next/link";
 
-export default function WritingCard({
+export default function PostCard({
   title,
   created,
   href,

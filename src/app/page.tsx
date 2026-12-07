@@ -1,5 +1,5 @@
 import Link from "next/link";
-import Post from "@/components/WritingCard";
+import Post from "@/components/PostCard";
 import { getSortedPostsData } from "@/lib/writings";
 import FadeIn from "@/components/FadeIn";
 import { Navigation } from "lucide-react";
